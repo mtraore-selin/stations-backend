@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS station (
+  id BIGSERIAL PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  address_line VARCHAR(160) NOT NULL,
+  postal_code VARCHAR(20) NOT NULL,
+  city VARCHAR(120) NOT NULL,
+  country VARCHAR(2) NOT NULL,
+  latitude DOUBLE PRECISION,
+  longitude DOUBLE PRECISION,
+  created_at TIMESTAMP DEFAULT now(),
+  updated_at TIMESTAMP DEFAULT now()
+);
